@@ -1,10 +1,10 @@
 :root {
-  --bg: #fbf3f0;
+  --bg: #f0f7f2;
   --card: #ffffff;
   --text: #1f2330;
   --muted: #5b6070;
-  --accent: #c4503f;
-  --border: #f0ddd6;
+  --accent: #1f8a55;
+  --border: #d6eadc;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -12,7 +12,7 @@
     --card: #1f2029;
     --text: #eceef4;
     --muted: #a3a7b6;
-    --accent: #f2917f;
+    --accent: #6fd49a;
     --border: #2d2f3b;
   }
 }
